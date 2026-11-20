@@ -487,5 +487,24 @@
 	    "This extended set gives them room to follow those connections properly. No compressed history lesson or quick succession of classics. A long-form meeting between two selectors whose work has continually pushed UK soundsystem music forward. Seasoning family <a href='artist/YouYou'>YouYou</a> opens the room.",
 	    "At 9pm, before the music begins, Lauren Martin will join us all for a discussion and Q&A around her seminal new book on dubstep’s story, Aftershock: The Seismic Impact of Dubstep, where the book will be available for purchase. Her original interviews and reporting offer an original insight of the culture surrounding the sound, creating a natural point of entry into the night."
 	    ]
+    },
+    "20260904": {
+	"name": "Seasoning Winter Party 2026",
+	"date": "2026-12-19",
+	"venue": "SVA",
+	"city": "Stroud",
+	"permalink": "event/winter-party-2026",
+	"artists": [
+	    "Tim Reaper",
+	    "Henry Greenleaf",
+	    "Basic Chanel",
+	    "Rishi",
+	    "Ostad",
+	    "Sask",
+	    "Re-cast",
+	    "Spinstress"
+	],
+	"image": "26",
+	"tickets": "https://www.sva.org.uk/events/2026/12/19/sva-christmas-party"
     }
 }

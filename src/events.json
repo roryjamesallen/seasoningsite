@@ -506,5 +506,21 @@
 	],
 	"image": "26",
 	"tickets": "https://www.sva.org.uk/events/2026/12/19/sva-christmas-party"
+    },
+    "20270129": {
+	"name": "Seasoning X Colour Factory: Rave Culture Is Folk Culture",
+	"date": "2027-01-29",
+	"venue": "Colour Factory",
+	"city": "London",
+	"permalink": "event/seasoning-x-colour-factory",
+	"description": "Stepping into the year at Colour Factory with a rare DJ set from Matthew Herbert. For this one, we’ve built a programme exploring the emerging idea of rave culture as folk culture, tracing a narrow line through the deep winter night.",
+	"artists": [
+	    "Matthew Herbert",
+	    "Donna Leake",
+	    "K-LONE",
+	    "Lovellious"
+	],
+	"image": "27",
+	"tickets": ""
     }
 }
